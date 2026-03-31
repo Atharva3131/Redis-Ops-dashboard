@@ -147,4 +147,4 @@ with gr.Blocks() as demo:
         outputs=[logs, output, job, latency, queue]
     )
 
-demo.launch()
+demo.launch(server_name="0.0.0.0", server_port=10000)
